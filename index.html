@@ -282,7 +282,7 @@ footer{padding:28px 16px 0;max-width:1120px;margin:0 auto;text-align:center;font
     <div class="contact-box">
       <div class="email-big">gonggan5252@naver.com</div>
       <div class="info-row">
-        <span>TEL: <a href="tel:01024568019" style="color:#fff;font-weight:700">010-2456-8019</a></span>
+        <span>TEL: <a id="contactTel" href="tel:01024568019" style="color:#fff;font-weight:700">010-2456-8019</a></span>
         <span id="addrText"></span>
         <span id="bizReg"></span>
       </div>
@@ -1092,6 +1092,16 @@ function render(code){
   document.getElementById("addrText").textContent = d.addr;
   document.getElementById("bizReg").textContent = d.biz;
   document.getElementById("contactNote").textContent = d.contactNote;
+  const telEl = document.getElementById("contactTel");
+  if (telEl) {
+    if (code === "ko") {
+      telEl.textContent = "010-2456-8019";
+      telEl.href = "tel:01024568019";
+    } else {
+      telEl.textContent = "+82-10-2456-8019";
+      telEl.href = "tel:+821024568019";
+    }
+  }
 }
 
 render(sessionStorage.getItem("konggan_lang") || "ko");
