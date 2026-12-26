@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>주식회사 공간이엔티</title>
+<meta name="description" content="주식회사 공간이엔티 (KONGGAN E&T Co., Ltd.) · PT THE SPACE INDONESIA — 동남아시아 오토바이 EL 안전 헬멧·재킷·안전용품·광고판·특허 기술 및 인도네시아 태양광/BESS 사업, 각국 에이전시 모집">
+<meta name="keywords" content="공간이엔티,KONGGAN E&T,PT THE SPACE INDONESIA,EL 발광시트,EL 헬멧,EL 재킷,동남아 안전용품,인도네시아 태양광,BESS">
+<style>
+:root{
+  --bg:#090d12;
+  --surface:#111722;
+  --surface-2:#172030;
+  --line:#243247;
+  --cyan:#22d3ee;
+  --amber:#f59e0b;
+  --text:#f1f5f9;
+  --muted:#94a3b8;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--text);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+img{display:block;width:100%;height:auto;border-radius:12px}
+a{color:inherit;text-decoration:none}
+
+.topbar{
+  position:sticky;top:0;z-index:30;
+  background:rgba(9,13,18,.9);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1120px;margin:0 auto;padding:12px 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.brand-wrap{display:flex;flex-direction:column;gap:1px}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.brand-sub{font-size:11px;color:var(--cyan);font-weight:600}
+.lang-strip{
+  display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;min-width:0;max-width:100%;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.lang-strip::-webkit-scrollbar{display:none}
+.lang-btn{
+  flex:0 0 auto;min-height:36px;padding:0 12px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  font-size:12px;font-weight:700;cursor:pointer;transition:.15s;
+}
+.lang-btn:active{transform:scale(.96)}
+.lang-btn.active{background:var(--cyan);color:#061018;border-color:var(--cyan)}
+
+.container{max-width:1120px;margin:0 auto;padding:0 16px}
+
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-media{position:relative;min-height:360px;max-height:520px;overflow:hidden;background:#05080d}
+.hero-media img{width:100%;height:100%;min-height:360px;object-fit:cover;border-radius:0;opacity:.62}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(9,13,18,.28) 0%,rgba(9,13,18,.78) 58%,rgba(9,13,18,.98) 100%);
+  display:flex;align-items:flex-end;
+}
+.hero-inner{max-width:1120px;width:100%;margin:0 auto;padding:28px 16px 32px}
+.hero h1{font-size:clamp(26px,5.2vw,44px);font-weight:900;letter-spacing:-.025em;line-height:1.18;color:#fff}
+.hero-sub{margin-top:10px;font-size:clamp(14px,2.2vw,18px);color:#cbd5e1;max-width:740px}
+.hero-cta{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.btn-primary,.btn-secondary{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:46px;padding:0 18px;border-radius:12px;font-size:14px;font-weight:700;
+}
+.btn-primary{background:var(--cyan);color:#061018}
+.btn-secondary{background:var(--surface);border:1px solid var(--line);color:#fff}
+
+section{padding:36px 0;border-bottom:1px solid rgba(36,50,71,.6)}
+.sec-title{font-size:clamp(21px,3.6vw,30px);font-weight:800;letter-spacing:-.02em;color:#fff}
+.sec-desc{margin-top:6px;font-size:14px;color:var(--muted)}
+.divider-line{width:48px;height:3px;background:var(--cyan);border-radius:2px;margin:10px 0 18px}
+.divider-line.amber{background:var(--amber)}
+
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:680px){
+  .grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;min-width:0;
+}
+.card.amber{border-color:rgba(245,158,11,.55)}
+.card.cyan{border-color:rgba(34,211,238,.45)}
+.card h3{font-size:17px;font-weight:800;color:#fff;margin-bottom:6px}
+.card p,.card li{font-size:14px;color:#cbd5e1}
+.card ul{list-style:none;display:grid;gap:6px;margin-top:10px}
+.mono{font-family:"JetBrains Mono",monospace;color:var(--cyan);font-size:13px;font-weight:700}
+.amber-text{color:var(--amber);font-weight:700}
+
+.img-card{padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.img-card img{border-radius:10px;background:#0a0f17}
+.img-cap{margin-top:10px;font-size:13px;font-weight:700;color:#e2e8f0;text-align:center}
+.white-box{background:#fff;border-radius:12px;padding:8px}
+
+.entity-flow{display:grid;gap:12px;grid-template-columns:1fr;margin-top:16px}
+@media(min-width:760px){.entity-flow{grid-template-columns:1fr 1fr 1.25fr}}
+
+.country-grid{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+@media(min-width:680px){.country-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.country-tile{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:16px 10px;text-align:center;
+}
+.country-tile.hi{border-color:rgba(245,158,11,.65)}
+.country-tile.cy{border-color:rgba(34,211,238,.55)}
+.country-name{font-size:17px;font-weight:800;color:#fff}
+.country-sub{font-size:11px;color:var(--cyan);margin-top:4px;font-weight:700}
+.country-tile.hi .country-sub{color:var(--amber)}
+
+.contact-box{
+  margin-top:18px;background:var(--surface-2);border:1px solid var(--cyan);
+  border-radius:18px;padding:22px;display:grid;gap:12px;
+}
+.email-big{
+  font-size:clamp(20px,4vw,30px);font-weight:900;color:var(--cyan);
+  word-break:break-all;user-select:all;-webkit-user-select:all;
+}
+.info-row{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#cbd5e1}
+footer{padding:28px 16px 0;max-width:1120px;margin:0 auto;text-align:center;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-wrap">
+      <div class="brand-name" id="topBrand">주식회사 공간이엔티</div>
+      <div class="brand-sub">KONGGAN E&amp;T · PT THE SPACE INDONESIA</div>
+    </div>
+    <nav class="lang-strip" id="langStrip" aria-label="Language"></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-media">
+    <img src="hero-el.png" alt="Konggan E&T EL safety technology">
+    <div class="hero-overlay">
+      <div class="hero-inner">
+        <h1 id="heroTitle"></h1>
+        <p class="hero-sub" id="heroSub"></p>
+        <div class="hero-cta">
+          <a class="btn-primary" href="mailto:gonggan5252@naver.com" id="ctaMail">gonggan5252@naver.com</a>
+          <a class="btn-secondary" href="tel:01024568019">010-2456-8019</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="container">
+  <section>
+    <h2 class="sec-title" id="scopeTitle"></h2>
+    <p class="sec-desc" id="scopeSub"></p>
+    <div class="divider-line"></div>
+    <div class="grid cols-4" id="scopeGrid"></div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="rideTitle"></h2>
+    <p class="sec-desc" id="rideSub"></p>
+    <div class="divider-line"></div>
+    <div class="grid cols-2">
+      <div class="img-card">
+        <img src="sample-riding-maxim.jpg" alt="maxim EL jacket and NHK helmet">
+        <div class="img-cap" id="rideCap1"></div>
+      </div>
+      <div class="img-card">
+        <img src="sample-riding-grab.jpg" alt="Grab EL jacket and NHK helmet">
+        <div class="img-cap" id="rideCap2"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="sampleTitle"></h2>
+    <p class="sec-desc" id="sampleSub"></p>
+    <div class="divider-line"></div>
+    <div class="grid cols-2">
+      <div class="img-card">
+        <img src="sample-p1.jpg" alt="NHK helmet, Grab and maxim jackets">
+        <div class="img-cap" id="p1Cap"></div>
+      </div>
+      <div class="img-card">
+        <img src="sample-p2.jpg" alt="Police, highway, and safety vests">
+        <div class="img-cap" id="p2Cap"></div>
+      </div>
+      <div class="img-card">
+        <img src="sample-p3.jpg" alt="Fluorescent vest, GrabFood signboard, MANNA vest">
+        <div class="img-cap" id="p3Cap"></div>
+      </div>
+      <div class="img-card">
+        <img src="sample-p4.jpg" alt="EL graphic bomber and emblem vest">
+        <div class="img-cap" id="p4Cap"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="engTitle"></h2>
+    <p class="sec-desc" id="engSub"></p>
+    <div class="divider-line"></div>
+    <div class="grid cols-2">
+      <div class="img-card">
+        <div class="white-box"><img src="el-tpu-exploded.png" alt="TPU waterproof inverter case exploded view"></div>
+        <div class="img-cap" id="engCap1"></div>
+      </div>
+      <div class="img-card">
+        <div class="white-box"><img src="el-tpu-section.png" alt="Bottom-center direct wire cross-section"></div>
+        <div class="img-cap" id="engCap2"></div>
+      </div>
+    </div>
+    <div class="grid cols-4" style="margin-top:14px" id="engSpecs"></div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="ipTitle"></h2>
+    <p class="sec-desc" id="ipSub"></p>
+    <div class="divider-line amber"></div>
+    <div class="grid cols-3" id="ipGrid"></div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="idTitle"></h2>
+    <p class="sec-desc" id="idSub"></p>
+    <div class="divider-line amber"></div>
+    <div class="entity-flow" id="entityFlow"></div>
+    <div class="grid cols-4" style="margin-top:14px" id="idTiles"></div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="solTitle"></h2>
+    <p class="sec-desc" id="solSub"></p>
+    <div class="divider-line amber"></div>
+    <div class="grid cols-2" style="align-items:center">
+      <div class="img-card">
+        <img src="solar-indonesia.png" alt="Indonesia Solar PV and BESS project">
+      </div>
+      <div class="card amber">
+        <h3 id="solBoxTitle">PT THE SPACE INDONESIA</h3>
+        <ul id="solList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-title" id="agTitle"></h2>
+    <p class="sec-desc" id="agSub"></p>
+    <div class="divider-line amber"></div>
+    <div class="country-grid" id="countryGrid"></div>
+    <div class="grid cols-4" style="margin-top:16px" id="agBenefits"></div>
+  </section>
+
+  <section style="border-bottom:none">
+    <h2 class="sec-title" id="contactTitle"></h2>
+    <p class="sec-desc" id="contactSub"></p>
+    <div class="contact-box">
+      <div class="email-big">gonggan5252@naver.com</div>
+      <div class="info-row">
+        <span>TEL: <a href="tel:01024568019" style="color:#fff;font-weight:700">010-2456-8019</a></span>
+        <span id="addrText"></span>
+        <span id="bizReg"></span>
+      </div>
+      <div class="info-row" style="font-size:13px;color:var(--muted)" id="contactNote"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 KONGGAN E&amp;T Co., Ltd. · PT THE SPACE INDONESIA
+</footer>
+
+<script>
+const LANGS = [
+  {code:"ko", label:"한국어"},
+  {code:"en", label:"EN"},
+  {code:"id", label:"ID"},
+  {code:"vi", label:"VI"},
+  {code:"th", label:"TH"},
+  {code:"ms", label:"MS"},
+  {code:"uz", label:"UZ"}
+];
+
+const DATA = {
+  ko: {
+    brand:"주식회사 공간이엔티",
+    heroTitle:"밤을 밝히는 EL 안전 기술,\n동남아를 잇는 에너지",
+    heroSub:"동남아시아 오토바이 EL 헬멧·라이더 재킷·각종 안전용품·EL 광고판부터 인도네시아 태양광/BESS 프로젝트까지. 한국 본사 R&D와 현지 법인이 함께 움직입니다.",
+    scopeTitle:"핵심 사업 영역",
+    scopeSub:"모빌리티 안전·EL 광고·신재생에너지를 연결하는 통합 수출 플랫폼",
+    scope:[
+      ["EL 오토바이 헬멧·재킷","동남아 라이더(Grab·maxim·NHK 등) 맞춤형 야간 능동 발광 안전 장비"],
+      ["공공·산업 안전용품","경찰·도로공사·건설·야간 작업자용 EL 안전조끼 및 엠블럼 의류"],
+      ["EL 광고판·사인물","배달통(GrabFood 등)·매장·모빌리티용 초박형 고시인성 EL 발광 광고판"],
+      ["인도네시아 태양광·BESS","술라웨시 2 MWp+·수마트라 1 MWp급 태양광 및 ESS 연계 개발"]
+    ],
+    rideTitle:"실물 주행 시연",
+    rideSub:"실제 NHK EL 헬멧·maxim/Grab EL 재킷 야간 주행 및 점멸 시인성",
+    rideCap1:"maxim EL 재킷 & NHK EL 헬멧 (자카르타 야간 주행)",
+    rideCap2:"Grab EL 재킷 & NHK EL 헬멧 (능동 점멸 안전 효과)",
+    sampleTitle:"실물 제작 샘플 (11종+)",
+    sampleSub:"헬멧·재킷·안전조끼·배달 광고판·커스텀 그래픽 전 라인업",
+    p1Cap:"01 · NHK 헬멧 / Grab · maxim 라이더 재킷",
+    p2Cap:"02 · 경찰 / 도로공사(ex) / 안전제일 조끼",
+    p3Cap:"03 · 형광 조끼 / GrabFood 광고판 / MANNA 조끼",
+    p4Cap:"04 · EL 그래픽 점퍼 / 커스텀 엠블럼 안전조끼",
+    engTitle:"R&D 설계 · 외장형 TPU 방수 인버터 케이스",
+    engSub:"헬멧 내부 EPS 폼을 훼손하지 않는 초소형·하단 중앙 배선 직통 구조",
+    engCap1:"초소형 고경도 TPU 일체형 분해도",
+    engCap2:"하단 중앙 배선 직통 결합 단면도",
+    engSpecs:[
+      ["재질","고경도 TPU (Shore A 80~90)"],
+      ["배선 인출","하단 중앙 직통 결합"],
+      ["전원 / 출력","3.7V 800mAh / 80V EL"],
+      ["결합 구조","나사·격벽 없는 일체형"]
+    ],
+    ipTitle:"특허 2건 & 인도네시아 상표권",
+    ipSub:"독자 기술력과 현지 브랜드 권리를 확보했습니다",
+    ip:[
+      ["KOREAN PATENT 01","제10-2839376호","전자 발광 모듈 구비 헬멧",[
+        "출원: 10-2025-0030673 (2025.03.10)",
+        "등록: 2025.07.23",
+        "권리자: 강종원 · 통상실시: 공간이엔티",
+        "외장 전원부로 내부 EPS 충격흡수층 보호"
+      ]],
+      ["KOREAN PATENT 02","제10-2954643호","EL 발광시트 안전 의복",[
+        "출원: 10-2025-0200244 (2025.12.16)",
+        "등록: 2026.04.15",
+        "권리자: 강종원 · 통상실시: 공간이엔티",
+        "인니 우선권 회복 검토 (마감 2027.04.16)"
+      ]],
+      ["INDONESIA TRADEMARK","IDM001491735","THE SPACE E&T (16류)",[
+        "출원: DID2026007404 (2026.01.23)",
+        "등록: 2026.08.10 (2036.01.23까지)",
+        "지정상품: 헬멧용 장식 스티커 등",
+        "9·11·37류 확장 출원 추진"
+      ]]
+    ],
+    idTitle:"인도네시아 메인법인 설립 완료",
+    idSub:"한국 본사 R&D·IP + 인도네시아 현지 실행 플랫폼",
+    entity:[
+      ["한국 본사 (50%)","주식회사 공간이엔티","사업자 484-88-03557"],
+      ["대표이사 (50%)","강종원","인도네시아 사업 경험 15년+"],
+      ["인도네시아 메인법인 · PT PMA","PT THE SPACE INDONESIA","한국 100% 출자 현지법인 설립 완료"]
+    ],
+    idTiles:[
+      ["01 · 인허가","태양광 발전업 KBLI\nNIB 등록 완료"],
+      ["02 · EL 샘플","헬멧·재킷 샘플 제작\n현지 통관 협의 중"],
+      ["03 · 특허·상표","IDM001491735 등록\n특허 2건 견적 진행"],
+      ["04 · 거버넌스","Komisaris · PKP · API\n현지 운영 체계 고도화"]
+    ],
+    solTitle:"인도네시아 태양광 & BESS 사업",
+    solSub:"PT THE SPACE INDONESIA 신재생에너지 추진 현황",
+    solList:[
+      "술라웨시 2 MWp PV + 5.6 MWh BESS 하이브리드 추진",
+      "Kepmen ESDM 264/2026 격리계통 전력 판매 단가 기준 검토",
+      "수마트라 1 MWp TKDN 인증 모듈·인버터 견적 진행",
+      "자카르타·발리 현지 태양광 컨설팅사 5곳 네트워크 확보",
+      "국내 EPC·금융 파트너 공동 개발 열려 있음"
+    ],
+    agTitle:"해외 각국 공식 에이전시 모집",
+    agSub:"베트남·태국·말레이시아·중앙아시아·인도네시아 공식 파트너를 찾습니다",
+    countries:[
+      ["베트남","VIETNAM","cy"],
+      ["태국","THAILAND","cy"],
+      ["말레이시아","MALAYSIA","cy"],
+      ["중앙아시아","UZBEKISTAN & CA","hi"],
+      ["인도네시아","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 · 독점 영업권","국가·지역별 공식 파트너십 및 시장 보호"],
+      ["02 · OEM 커스텀","배달앱·기관 맞춤형 EL 시트 및 로고 제작"],
+      ["03 · 샘플 우선 지원","현지 데모용 헬멧·재킷 샘플 우선 공급"],
+      ["04 · 본사 직접 지원","기술 자료·수출 서류·공동 프로젝트 대응"]
+    ],
+    contactTitle:"문의 및 제휴",
+    contactSub:"수출·샘플·OEM·국가별 에이전시·태양광 공동 개발 문의",
+    addr:"광주광역시 서구 매월2로 53 (매월동)",
+    biz:"사업자등록번호 484-88-03557",
+    contactNote:"※ 이메일 주소를 눌러 복사하거나 바로 메일을 보내실 수 있습니다."
+  },
+  en: {
+    brand:"KONGGAN E&T Co., Ltd.",
+    heroTitle:"EL Safety Technology That Shines,\nEnergy Linking Southeast Asia",
+    heroSub:"From motorcycle EL helmets, rider jackets, safety vests, and EL signboards to Indonesia solar PV & BESS projects. Driven by Korea HQ R&D and our local PT PMA entity.",
+    scopeTitle:"Core Business Scope",
+    scopeSub:"Integrated export & renewable energy platform across SE Asia",
+    scope:[
+      ["EL Helmets & Jackets","Active nighttime illumination gear tailored for Grab, maxim, and NHK riders"],
+      ["Public & Road Safety Gear","EL safety vests & emblems for police, highway crews, and industrial sites"],
+      ["EL Signboards","Ultra-thin high-visibility EL signs for delivery boxes (GrabFood) & storefronts"],
+      ["Indonesia Solar & BESS","Sulawesi 2 MWp+ hybrid PV+BESS and Sumatra 1 MWp TKDN sourcing"]
+    ],
+    rideTitle:"Real-World Riding Demo",
+    rideSub:"Live NHK EL Helmet + maxim / Grab EL Jacket nighttime blinking visibility",
+    rideCap1:"maxim EL Jacket & NHK EL Helmet (Jakarta Night Ride)",
+    rideCap2:"Grab EL Jacket & NHK EL Helmet (Active Flashing Safety)",
+    sampleTitle:"Real Product Samples (11+)",
+    sampleSub:"Complete lineup of helmets, jackets, safety vests, delivery signs & graphics",
+    p1Cap:"01 | NHK Helmet / Grab & maxim Rider Jackets",
+    p2Cap:"02 | Police / Highway (ex) / Safety-First Vests",
+    p3Cap:"03 | Fluorescent Vest / GrabFood EL Sign / MANNA Vest",
+    p4Cap:"04 | EL Graphic Bomber / Custom Emblem Vest",
+    engTitle:"R&D Design | External TPU Waterproof Inverter Case",
+    engSub:"Ultra-compact unibody with bottom-center direct wire routing protecting EPS liner",
+    engCap1:"Compact High-Hardness TPU Exploded View",
+    engCap2:"Bottom-Center Direct Wire Cross-Section",
+    engSpecs:[
+      ["Material","High-Hardness TPU (A 80-90)"],
+      ["Wire Exit","Bottom-Center Direct"],
+      ["Power / Out","3.7V 800mAh / 80V EL"],
+      ["Structure","Screwless Unibody"]
+    ],
+    ipTitle:"2 Patents & Indonesia Trademark",
+    ipSub:"Proprietary hardware IP and registered brand protection",
+    ip:[
+      ["KOREAN PATENT 01","No. 10-2839376","Helmet with Electronic Lighting Module",[
+        "App: 10-2025-0030673 (2025.03.10)",
+        "Granted: 2025.07.23",
+        "Owner: Jongwon Kang | Licensed: Konggan E&T",
+        "External power module preserves EPS liner"
+      ]],
+      ["KOREAN PATENT 02","No. 10-2954643","Safety Apparel with EL Light Sheet",[
+        "App: 10-2025-0200244 (2025.12.16)",
+        "Granted: 2026.04.15",
+        "Owner: Jongwon Kang | Licensed: Konggan E&T",
+        "ID priority restoration review (by 2027.04.16)"
+      ]],
+      ["INDONESIA TRADEMARK","IDM001491735","THE SPACE E&T (Class 16)",[
+        "App: DID2026007404 (2026.01.23)",
+        "Registered: 2026.08.10 (until 2036.01.23)",
+        "Goods: Decorative helmet stickers",
+        "Expansion planned: Classes 9, 11, 37"
+      ]]
+    ],
+    idTitle:"Indonesia Main Entity Established",
+    idSub:"Korea HQ R&D & IP + Local PT PMA Execution Platform",
+    entity:[
+      ["KOREA HQ (50%)","Konggan E&T Co., Ltd.","Reg: 484-88-03557"],
+      ["CEO (50%)","Jongwon Kang","15+ yrs in Indonesia"],
+      ["INDONESIA MAIN ENTITY | PT PMA","PT THE SPACE INDONESIA","100% Korean-owned PT PMA established"]
+    ],
+    idTiles:[
+      ["01 | Licensing","Solar Power KBLI\nregistered in NIB"],
+      ["02 | EL Samples","Helmet & jacket samples\ncustoms review active"],
+      ["03 | IP & Brand","IDM001491735 granted\npatent quotes active"],
+      ["04 | Governance","Komisaris, PKP & API\noperations upgrading"]
+    ],
+    solTitle:"Indonesia Solar PV & BESS",
+    solSub:"PT THE SPACE INDONESIA Renewable Energy Pipeline",
+    solList:[
+      "Sulawesi target: 2 MWp PV + 5.6 MWh BESS hybrid",
+      "Tariff track: Kepmen ESDM 264/2026 isolated grid",
+      "Sumatra sourcing: 1 MWp TKDN module & inverter RFQs",
+      "Local network: 5 Indonesian solar advisory firms",
+      "Open to Korean & global EPC / finance co-development"
+    ],
+    agTitle:"Global Agency Recruitment",
+    agSub:"Seeking official country agencies & distributors in ASEAN & Central Asia",
+    countries:[
+      ["Vietnam","VIETNAM","cy"],
+      ["Thailand","THAILAND","cy"],
+      ["Malaysia","MALAYSIA","cy"],
+      ["Central Asia","UZBEKISTAN & CA","hi"],
+      ["Indonesia","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 | Exclusive Territory","Official regional partnership & market protection"],
+      ["02 | OEM & Custom Logos","Tailored EL sheets for delivery apps & agencies"],
+      ["03 | Sample Support","Priority helmet & jacket samples for local demos"],
+      ["04 | Direct HQ Support","Tech docs, export papers & joint project support"]
+    ],
+    contactTitle:"Contact & Partnerships",
+    contactSub:"Export, samples, OEM, country agencies & solar co-development",
+    addr:"53, Maewol 2-ro, Seo-gu, Gwangju, Korea",
+    biz:"Reg: 484-88-03557",
+    contactNote:"Direct email inquiry: gonggan5252@naver.com"
+  },
+  id: {
+    brand:"KONGGAN E&T Co., Ltd.",
+    heroTitle:"Teknologi Keselamatan EL,\nEnergi Penghubung Asia Tenggara",
+    heroSub:"Mulai dari helm motor EL, jaket rider, rompi keselamatan, papan iklan EL hingga proyek PLTS & BESS di Indonesia.",
+    scopeTitle:"Bidang Usaha Utama",
+    scopeSub:"Platform ekspor terpadu & energi terbarukan Korea - Indonesia",
+    scope:[
+      ["Helm & Jaket EL","Perlengkapan malam aktif untuk rider Grab, maxim & NHK"],
+      ["Alat Keselamatan Publik","Rompi EL polisi, jalan tol & area industri"],
+      ["Papan Iklan EL","Papan EL ultra-tipis untuk box kurir (GrabFood) & toko"],
+      ["PLTS & BESS Indonesia","Target Sulawesi 2 MWp+ & pengadaan Sumatra 1 MWp TKDN"]
+    ],
+    rideTitle:"Uji Jalan Nyata",
+    rideSub:"Helm EL NHK & Jaket EL maxim/Grab dengan efek kedip aktif di malam hari",
+    rideCap1:"Jaket EL maxim & Helm EL NHK (Jakarta)",
+    rideCap2:"Jaket EL Grab & Helm EL NHK (Efek Kedip Aktif)",
+    sampleTitle:"Sampel Nyata (11+)",
+    sampleSub:"Lini lengkap helm, jaket, rompi keselamatan, papan iklan & grafis EL",
+    p1Cap:"01 | Helm NHK / Jaket Rider Grab & maxim",
+    p2Cap:"02 | Rompi Polisi / Jalan Tol (ex) / Keselamatan",
+    p3Cap:"03 | Rompi Fluoresen / Papan GrabFood / Rompi MANNA",
+    p4Cap:"04 | Jaket Grafis EL / Rompi Emblem EL",
+    engTitle:"Desain R&D | Casing Inverter Kedap Air TPU",
+    engSub:"Struktur ringkas tanpa sekrup dengan jalur kabel tengah bawah langsung",
+    engCap1:"Tampilan Exploded Casing TPU Kompak",
+    engCap2:"Potongan Melintang Jalur Kabel Bawah Tengah",
+    engSpecs:[
+      ["Material","TPU Keras (Shore A 80-90)"],
+      ["Jalur Kabel","Tengah Bawah Langsung"],
+      ["Daya","3.7V 800mAh / 80V EL"],
+      ["Struktur","Tanpa Sekrup Terpadu"]
+    ],
+    ipTitle:"2 Paten & Merek Dagang Indonesia",
+    ipSub:"Perlindungan teknologi & merek resmi di Korea dan Indonesia",
+    ip:[
+      ["PATEN KOREA 01","No. 10-2839376","Helm dengan Modul Pencahayaan Elektronik",[
+        "Ajuan: 10-2025-0030673 (2025.03.10)",
+        "Terdaftar: 2025.07.23",
+        "Pemilik: Jongwon Kang | Lisensi: Konggan E&T",
+        "Modul daya eksternal menjaga EPS helm"
+      ]],
+      ["PATEN KOREA 02","No. 10-2954643","Pakaian Keselamatan dengan Lembaran EL",[
+        "Ajuan: 10-2025-0200244 (2025.12.16)",
+        "Terdaftar: 2026.04.15",
+        "Pemilik: Jongwon Kang | Lisensi: Konggan E&T",
+        "Pemulihan prioritas ID (batas 2027.04.16)"
+      ]],
+      ["MEREK INDONESIA","IDM001491735","THE SPACE E&T (Kelas 16)",[
+        "Ajuan: DID2026007404 (2026.01.23)",
+        "Terdaftar: 2026.08.10 (s/d 2036.01.23)",
+        "Produk: Stiker dekoratif helm",
+        "Ekspansi Kelas 9, 11, 37 disiapkan"
+      ]]
+    ],
+    idTitle:"Perusahaan Utama Indonesia Telah Berdiri",
+    idSub:"R&D Korea + Platform Eksekusi Lokal PT PMA",
+    entity:[
+      ["PUSAT KOREA (50%)","Konggan E&T Co., Ltd.","No. Reg: 484-88-03557"],
+      ["CEO (50%)","Jongwon Kang","15+ thn di Indonesia"],
+      ["ENTITAS UTAMA INDONESIA","PT THE SPACE INDONESIA","PT PMA 100% modal Korea berdiri"]
+    ],
+    idTiles:[
+      ["01 | Perizinan","KBLI Pembangkit Surya\nterdaftar di NIB"],
+      ["02 | Sampel EL","Sampel helm & jaket\nproses bea cukai aktif"],
+      ["03 | IP & Merek","IDM001491735 terdaftar\npenawaran paten aktif"],
+      ["04 | Tata Kelola","Komisaris, PKP & API\noperasional diperkuat"]
+    ],
+    solTitle:"Proyek PLTS & BESS Indonesia",
+    solSub:"Energi Terbarukan PT THE SPACE INDONESIA",
+    solList:[
+      "Target Sulawesi: Hibrida 2 MWp PV + 5.6 MWh BESS",
+      "Skema tarif: Kepmen ESDM 264/2026 sistem terisolasi",
+      "Pengadaan Sumatra: RFQ modul & inverter TKDN 1 MWp",
+      "Jaringan lokal: 5 konsultan surya terkemuka",
+      "Terbuka mitra EPC & pendanaan bersama"
+    ],
+    agTitle:"Rekrutmen Agen Resmi Global",
+    agSub:"Membuka peluang distributor & agen di ASEAN dan Asia Tengah",
+    countries:[
+      ["Vietnam","VIETNAM","cy"],
+      ["Thailand","THAILAND","cy"],
+      ["Malaysia","MALAYSIA","cy"],
+      ["Asia Tengah","UZBEKISTAN & CA","hi"],
+      ["Indonesia","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 | Wilayah Eksklusif","Kemitraan resmi & perlindungan pasar regional"],
+      ["02 | OEM & Logo Kustom","Lembaran EL khusus untuk aplikasi & instansi"],
+      ["03 | Dukungan Sampel","Prioritas sampel helm & jaket untuk demo lokal"],
+      ["04 | Dukungan Langsung","Dokumen teknis, ekspor & proyek bersama"]
+    ],
+    contactTitle:"Kontak & Kemitraan",
+    contactSub:"Ekspor, sampel, OEM, agen resmi & kolaborasi proyek surya",
+    addr:"53, Maewol 2-ro, Seo-gu, Gwangju, Korea",
+    biz:"No. Reg: 484-88-03557",
+    contactNote:"Kirim pertanyaan langsung ke gonggan5252@naver.com"
+  },
+  vi: {
+    brand:"KONGGAN E&T Co., Ltd.",
+    heroTitle:"Công nghệ an toàn EL tỏa sáng,\nNăng lượng kết nối Đông Nam Á",
+    heroSub:"Mũ bảo hiểm EL, áo khoác tài xế, đồ bảo hộ, biển quảng cáo EL và dự án điện mặt trời / BESS tại Indonesia.",
+    scopeTitle:"Lĩnh vực kinh doanh chính",
+    scopeSub:"Nền tảng xuất khẩu & năng lượng tái tạo Hàn Quốc - Indonesia",
+    scope:[
+      ["Mũ & Áo khoác EL","Trang bị phát sáng ban đêm cho tài xế Grab, maxim, NHK"],
+      ["Đồ bảo hộ công cộng","Áo EL cảnh sát, đường cao tốc và công trường"],
+      ["Biển quảng cáo EL","Biển EL siêu mỏng cho hộp giao hàng GrabFood & cửa hàng"],
+      ["Điện mặt trời & BESS","Dự án Sulawesi 2 MWp+ & Sumatra 1 MWp TKDN"]
+    ],
+    rideTitle:"Chạy xe thực tế",
+    rideSub:"Mũ EL NHK & áo khoác maxim / Grab phát sáng nhấp nháy ban đêm",
+    rideCap1:"Áo khoác EL maxim & Mũ EL NHK (Jakarta)",
+    rideCap2:"Áo khoác EL Grab & Mũ EL NHK (Nhấp nháy chủ động)",
+    sampleTitle:"Mẫu thực tế (11+)",
+    sampleSub:"Đầy đủ mũ, áo khoác, áo phản quang, biển hiệu & đồ họa EL",
+    p1Cap:"01 | Mũ NHK / Áo khoác Grab & maxim",
+    p2Cap:"02 | Áo cảnh sát / Cao tốc (ex) / An toàn lao động",
+    p3Cap:"03 | Áo dạ quang / Biển GrabFood / Áo MANNA",
+    p4Cap:"04 | Áo khoác đồ họa EL / Áo logo EL",
+    engTitle:"Thiết kế R&D | Hộp nguồn chống nước TPU",
+    engSub:"Thiết kế nhỏ gọn nguyên khối, đi dây trực tiếp đáy giữa",
+    engCap1:"Bản vẽ tách lớp hộp TPU nhỏ gọn",
+    engCap2:"Mặt cắt đi dây trực tiếp đáy giữa",
+    engSpecs:[
+      ["Vật liệu","TPU cứng (Shore A 80-90)"],
+      ["Đầu dây","Đáy giữa trực tiếp"],
+      ["Nguồn","3.7V 800mAh / 80V EL"],
+      ["Kết cấu","Nguyên khối không vít"]
+    ],
+    ipTitle:"2 Bằng sáng chế & Nhãn hiệu Indonesia",
+    ipSub:"Bảo hộ công nghệ độc quyền tại Hàn Quốc và Indonesia",
+    ip:[
+      ["BẰNG SÁNG CHẾ 01","Số 10-2839376","Mũ bảo hiểm có mô-đun chiếu sáng EL",[
+        "Đơn: 10-2025-0030673 (2025.03.10)",
+        "Cấp bằng: 2025.07.23",
+        "Chủ sở hữu: Jongwon Kang",
+        "Bộ nguồn ngoài bảo vệ lớp EPS"
+      ]],
+      ["BẰNG SÁNG CHẾ 02","Số 10-2954643","Trang phục bảo hộ tấm phát sáng EL",[
+        "Đơn: 10-2025-0200244 (2025.12.16)",
+        "Cấp bằng: 2026.04.15",
+        "Chủ sở hữu: Jongwon Kang",
+        "Khôi phục ưu tiên ID (hạn 2027.04.16)"
+      ]],
+      ["NHÃN HIỆU INDONESIA","IDM001491735","THE SPACE E&T (Nhóm 16)",[
+        "Đơn: DID2026007404 (2026.01.23)",
+        "Đăng ký: 2026.08.10 (đến 2036.01.23)",
+        "Sản phẩm: Nhãn dán trang trí mũ",
+        "Dự kiến mở rộng nhóm 9, 11, 37"
+      ]]
+    ],
+    idTitle:"Đã thành lập pháp nhân chính tại Indonesia",
+    idSub:"R&D Hàn Quốc + Nền tảng PT PMA thực thi tại Indonesia",
+    entity:[
+      ["TRỤ SỞ HÀN QUỐC (50%)","Konggan E&T Co., Ltd.","ĐKKD: 484-88-03557"],
+      ["CEO (50%)","Jongwon Kang","15+ năm tại Indonesia"],
+      ["PHÁP NHÂN CHÍNH","PT THE SPACE INDONESIA","PT PMA 100% vốn Hàn Quốc"]
+    ],
+    idTiles:[
+      ["01 | Giấy phép","Đã đăng ký KBLI điện\nmặt trời trong NIB"],
+      ["02 | Mẫu EL","Đã làm mẫu mũ & áo\nđang làm thông quan"],
+      ["03 | IP & Nhãn hiệu","Đã có IDM001491735\nđang báo giá bằng SC"],
+      ["04 | Quản trị","Komisaris, PKP & API\nđang hoàn thiện"]
+    ],
+    solTitle:"Dự án Điện mặt trời & BESS",
+    solSub:"Năng lượng tái tạo PT THE SPACE INDONESIA",
+    solList:[
+      "Mục tiêu Sulawesi: Hybrid 2 MWp PV + 5.6 MWh BESS",
+      "Khung giá: Kepmen ESDM 264/2026 lưới cô lập",
+      "Sumatra: RFQ tấm pin & inverter TKDN 1 MWp",
+      "Mạng lưới: 5 công ty tư vấn năng lượng mặt trời",
+      "Sẵn sàng hợp tác EPC & tài chính"
+    ],
+    agTitle:"Tuyển đại lý chính thức toàn cầu",
+    agSub:"Chào đón đối tác tại ASEAN và Trung Á",
+    countries:[
+      ["Việt Nam","VIETNAM","cy"],
+      ["Thái Lan","THAILAND","cy"],
+      ["Malaysia","MALAYSIA","cy"],
+      ["Trung Á","UZBEKISTAN & CA","hi"],
+      ["Indonesia","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 | Độc quyền khu vực","Bảo vệ thị trường theo từng quốc gia"],
+      ["02 | OEM & Logo riêng","Thiết kế EL theo thương hiệu địa phương"],
+      ["03 | Hỗ trợ hàng mẫu","Ưu tiên mũ & áo mẫu trình diễn"],
+      ["04 | Hỗ trợ trực tiếp","Tài liệu kỹ thuật & xuất khẩu"]
+    ],
+    contactTitle:"Liên hệ & Hợp tác",
+    contactSub:"Xuất khẩu, hàng mẫu, OEM, đại lý & điện mặt trời",
+    addr:"53, Maewol 2-ro, Seo-gu, Gwangju, Korea",
+    biz:"ĐKKD: 484-88-03557",
+    contactNote:"Email trực tiếp: gonggan5252@naver.com"
+  },
+  th: {
+    brand:"KONGGAN E&T Co., Ltd.",
+    heroTitle:"เทคโนโลยีความปลอดภัย EL\nพลังงานเชื่อมเอเชียตะวันออกเฉียงใต้",
+    heroSub:"หมวกกันน็อก EL เสื้อแจ็กเก็ตไรเดอร์ อุปกรณ์นิรภัย ป้ายไฟ EL และโครงการโซลาร์/BESS ในอินโดนีเซีย",
+    scopeTitle:"ธุรกิจหลักของเรา",
+    scopeSub:"แพลตฟอร์มส่งออกและพลังงานสะอาด เกาหลี - อินโดนีเซีย",
+    scope:[
+      ["หมวกและเสื้อ EL","อุปกรณ์เรืองแสงยามค่ำคืนสำหรับไรเดอร์ Grab, maxim, NHK"],
+      ["ชุดนิรภัยสาธารณะ","เสื้อกั๊ก EL ตำรวจ งานทางหลวง และไซต์งาน"],
+      ["ป้ายโฆษณา EL","ป้ายไฟบางพิเศษสำหรับกล่องส่งอาหาร GrabFood"],
+      ["โซลาร์และ BESS","โครงการซูลาเวซี 2 MWp+ และสุมาตรา 1 MWp TKDN"]
+    ],
+    rideTitle:"ทดสอบวิ่งจริง",
+    rideSub:"หมวก EL NHK และเสื้อ EL maxim / Grab กะพริบเพิ่มการมองเห็นยามค่ำคืน",
+    rideCap1:"เสื้อ EL maxim และหมวก EL NHK (จาการ์ตา)",
+    rideCap2:"เสื้อ EL Grab และหมวก EL NHK (ไฟกะพริบเชิงรุก)",
+    sampleTitle:"ตัวอย่างจริง (11+ รุ่น)",
+    sampleSub:"หมวก แจ็กเก็ต เสื้อนิรภัย ป้ายไฟเดลิเวอรี และกราฟิก EL",
+    p1Cap:"01 | หมวก NHK / เสื้อไรเดอร์ Grab และ maxim",
+    p2Cap:"02 | เสื้อตำรวจ / ทางหลวง (ex) / เสื้อนิรภัย",
+    p3Cap:"03 | เสื้อสะท้อนแสง / ป้าย GrabFood / เสื้อ MANNA",
+    p4Cap:"04 | แจ็กเก็ตกราฟิก EL / เสื้อโลโก้ EL",
+    engTitle:"งานออกแบบ R&D | กล่องอินเวอร์เตอร์ TPU กันน้ำ",
+    engSub:"ขนาดกะทัดรัดไร้สกรู ช่องสายไฟตรงกลางด้านล่าง",
+    engCap1:"ภาพแยกชิ้นส่วนกล่อง TPU ขนาดเล็ก",
+    engCap2:"ภาพตัดขวางช่องเดินสายไฟตรงกลางด้านล่าง",
+    engSpecs:[
+      ["วัสดุ","TPU แข็ง (Shore A 80-90)"],
+      ["ช่องสายไฟ","ตรงกลางด้านล่าง"],
+      ["พลังงาน","3.7V 800mAh / 80V EL"],
+      ["โครงสร้าง","ไร้สกรู ชิ้นเดียว"]
+    ],
+    ipTitle:"สิทธิบัตร 2 ฉบับ & เครื่องหมายการค้าอินโดนีเซีย",
+    ipSub:"คุ้มครองเทคโนโลยีและแบรนด์ในเกาหลีและอินโดนีเซีย",
+    ip:[
+      ["สิทธิบัตรเกาหลี 01","No. 10-2839376","หมวกกันน็อกพร้อมโมดูลไฟ EL",[
+        "คำขอ: 10-2025-0030673 (2025.03.10)",
+        "จดทะเบียน: 2025.07.23",
+        "เจ้าของ: Jongwon Kang",
+        "แยกกล่องไฟภายนอก ปกป้องโฟม EPS"
+      ]],
+      ["สิทธิบัตรเกาหลี 02","No. 10-2954643","ชุดนิรภัยพร้อมแผ่นไฟ EL",[
+        "คำขอ: 10-2025-0200244 (2025.12.16)",
+        "จดทะเบียน: 2026.04.15",
+        "เจ้าของ: Jongwon Kang",
+        "กู้คืนสิทธิ ID (กำหนด 2027.04.16)"
+      ]],
+      ["เครื่องหมายการค้า ID","IDM001491735","THE SPACE E&T (จำพวก 16)",[
+        "คำขอ: DID2026007404 (2026.01.23)",
+        "จดทะเบียน: 2026.08.10 (ถึง 2036.01.23)",
+        "สินค้า: สติกเกอร์ตกแต่งหมวกกันน็อก",
+        "แผนขยายจำพวก 9, 11, 37"
+      ]]
+    ],
+    idTitle:"จัดตั้งบริษัทหลักในอินโดนีเซียแล้ว",
+    idSub:"R&D เกาหลี + แพลตฟอร์ม PT PMA ในอินโดนีเซีย",
+    entity:[
+      ["สำนักงานใหญ่เกาหลี (50%)","Konggan E&T Co., Ltd.","เลขทะเบียน: 484-88-03557"],
+      ["CEO (50%)","Jongwon Kang","ประสบการณ์ 15+ ปี"],
+      ["บริษัทหลักอินโดนีเซีย","PT THE SPACE INDONESIA","PT PMA ทุนเกาหลี 100%"]
+    ],
+    idTiles:[
+      ["01 | ใบอนุญาต","จดทะเบียน KBLI โซลาร์\nในระบบ NIB แล้ว"],
+      ["02 | ตัวอย่าง EL","หมวกและเสื้อตัวอย่าง\nกำลังประสานศุลกากร"],
+      ["03 | IP และแบรนด์","จด IDM001491735 แล้ว\nรอใบเสนอราคาสิทธิบัตร"],
+      ["04 | การบริหาร","วางระบบ Komisaris\nPKP และ API"]
+    ],
+    solTitle:"โครงการโซลาร์และ BESS อินโดนีเซีย",
+    solSub:"พลังงานหมุนเวียน PT THE SPACE INDONESIA",
+    solList:[
+      "เป้าหมายซูลาเวซี: ไฮบริด 2 MWp PV + 5.6 MWh BESS",
+      "โครงสร้างราคา: Kepmen ESDM 264/2026 ระบบแยก",
+      "จัดหาสุมาตรา: RFQ แผงและอินเวอร์เตอร์ TKDN 1 MWp",
+      "เครือข่ายที่ปรึกษาโซลาร์ท้องถิ่น 5 แห่ง",
+      "เปิดรับพันธมิตร EPC และการเงิน"
+    ],
+    agTitle:"เปิดรับตัวแทนจำหน่ายทั่วโลก",
+    agSub:"ยินดีต้อนรับพันธมิตรในอาเซียนและเอเชียกลาง",
+    countries:[
+      ["เวียดนาม","VIETNAM","cy"],
+      ["ไทย","THAILAND","cy"],
+      ["มาเลเซีย","MALAYSIA","cy"],
+      ["เอเชียกลาง","UZBEKISTAN & CA","hi"],
+      ["อินโดนีเซีย","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 | สิทธิเฉพาะพื้นที่","คุ้มครองตลาดรายประเทศ"],
+      ["02 | OEM และโลโก้","ผลิตแผ่น EL ตามแบรนด์ลูกค้า"],
+      ["03 | สินค้าตัวอย่าง","ส่งตัวอย่างหมวกและเสื้อเพื่อสาธิต"],
+      ["04 | ดูแลตรงจาก HQ","เอกสารเทคนิคและการส่งออก"]
+    ],
+    contactTitle:"ติดต่อและร่วมงาน",
+    contactSub:"ส่งออก ตัวอย่าง OEM ตัวแทนจำหน่าย และโครงการโซลาร์",
+    addr:"53, Maewol 2-ro, Seo-gu, Gwangju, Korea",
+    biz:"เลขทะเบียน: 484-88-03557",
+    contactNote:"ติดต่อทางอีเมล: gonggan5252@naver.com"
+  },
+  ms: {
+    brand:"KONGGAN E&T Co., Ltd.",
+    heroTitle:"Teknologi Keselamatan EL,\nTenaga Menghubungkan Asia Tenggara",
+    heroSub:"Topi keledar EL, jaket penunggang, vest keselamatan, papan iklan EL & projek solar / BESS di Indonesia.",
+    scopeTitle:"Bidang Perniagaan Utama",
+    scopeSub:"Platform eksport & tenaga boleh baharu Korea - Indonesia",
+    scope:[
+      ["Topi Keledar & Jaket EL","Keterlihatan malam aktif untuk penunggang Grab, maxim & NHK"],
+      ["Alat Keselamatan Awam","Vest EL polis, lebuhraya & tapak industri"],
+      ["Papan Iklan EL","Papan EL nipis untuk kotak kurir GrabFood & kedai"],
+      ["Solar & BESS Indonesia","Sasaran Sulawesi 2 MWp+ & Sumatra 1 MWp TKDN"]
+    ],
+    rideTitle:"Demo Tunggangan Sebenar",
+    rideSub:"Topi Keledar NHK & Jaket maxim / Grab dengan kelipan aktif waktu malam",
+    rideCap1:"Jaket EL maxim & Topi Keledar NHK (Jakarta)",
+    rideCap2:"Jaket EL Grab & Topi Keledar NHK (Kelipan Aktif)",
+    sampleTitle:"Sampel Sebenar (11+)",
+    sampleSub:"Topi keledar, jaket, vest keselamatan, papan iklan & grafik EL",
+    p1Cap:"01 | Helmet NHK / Jaket Rider Grab & maxim",
+    p2Cap:"02 | Vest Polis / Lebuhraya (ex) / Keselamatan",
+    p3Cap:"03 | Vest Pendarfluor / Papan GrabFood / Vest MANNA",
+    p4Cap:"04 | Jaket Grafik EL / Vest Emblem EL",
+    engTitle:"Reka Bentuk R&D | Bekas Inverter TPU Kalis Air",
+    engSub:"Struktur padat tanpa skru dengan laluan wayar bawah tengah",
+    engCap1:"Pandangan Terburai Bekas TPU Padat",
+    engCap2:"Keratan Rentas Laluan Wayar Bawah Tengah",
+    engSpecs:[
+      ["Bahan","TPU Keras (Shore A 80-90)"],
+      ["Wayar Keluar","Bawah Tengah Terus"],
+      ["Kuasa","3.7V 800mAh / 80V EL"],
+      ["Struktur","Tanpa Skru Bersepadu"]
+    ],
+    ipTitle:"2 Paten & Tanda Dagangan Indonesia",
+    ipSub:"Perlindungan teknologi & jenama di Korea dan Indonesia",
+    ip:[
+      ["PATEN KOREA 01","No. 10-2839376","Topi Keledar dengan Modul Lampu EL",[
+        "Mohon: 10-2025-0030673 (2025.03.10)",
+        "Daftar: 2025.07.23",
+        "Pemilik: Jongwon Kang",
+        "Modul kuasa luaran menjaga lapisan EPS"
+      ]],
+      ["PATEN KOREA 02","No. 10-2954643","Pakaian Keselamatan Kepingan EL",[
+        "Mohon: 10-2025-0200244 (2025.12.16)",
+        "Daftar: 2026.04.15",
+        "Pemilik: Jongwon Kang",
+        "Pemulihan keutamaan ID (2027.04.16)"
+      ]],
+      ["TANDA DAGANGAN ID","IDM001491735","THE SPACE E&T (Kelas 16)",[
+        "Mohon: DID2026007404 (2026.01.23)",
+        "Daftar: 2026.08.10 (hingga 2036.01.23)",
+        "Produk: Pelekat hiasan helmet",
+        "Perluasan Kelas 9, 11, 37 dirancang"
+      ]]
+    ],
+    idTitle:"Syarikat Utama Indonesia Ditubuhkan",
+    idSub:"R&D Korea + Platform PT PMA di Indonesia",
+    entity:[
+      ["IBU PEJABAT KOREA (50%)","Konggan E&T Co., Ltd.","No. Daftar: 484-88-03557"],
+      ["CEO (50%)","Jongwon Kang","15+ thn di Indonesia"],
+      ["ENTITI UTAMA INDONESIA","PT THE SPACE INDONESIA","PT PMA 100% milik Korea"]
+    ],
+    idTiles:[
+      ["01 | Perlesenan","KBLI Tenaga Solar\nberdaftar dalam NIB"],
+      ["02 | Sampel EL","Sampel helmet & jaket\nproses kastam aktif"],
+      ["03 | IP & Jenama","IDM001491735 berdaftar\nsebut harga paten aktif"],
+      ["04 | Tadbir Urus","Komisaris, PKP & API\noperasi diperkukuh"]
+    ],
+    solTitle:"Projek Solar PV & BESS Indonesia",
+    solSub:"Tenaga Boleh Baharu PT THE SPACE INDONESIA",
+    solList:[
+      "Sasaran Sulawesi: Hibrid 2 MWp PV + 5.6 MWh BESS",
+      "Skim tarif: Kepmen ESDM 264/2026 grid terpencil",
+      "Sumatra: RFQ modul & inverter TKDN 1 MWp",
+      "Rangkaian: 5 firma perunding solar tempatan",
+      "Terbuka rakan EPC & kewangan bersama"
+    ],
+    agTitle:"Pengambilan Ejen Rasmi Global",
+    agSub:"Mencari pengedar & ejen rasmi di ASEAN dan Asia Tengah",
+    countries:[
+      ["Vietnam","VIETNAM","cy"],
+      ["Thailand","THAILAND","cy"],
+      ["Malaysia","MALAYSIA","cy"],
+      ["Asia Tengah","UZBEKISTAN & CA","hi"],
+      ["Indonesia","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 | Wilayah Eksklusif","Perlindungan pasaran rasmi serantau"],
+      ["02 | OEM & Logo Khas","Kepingan EL khas ikut jenama tempatan"],
+      ["03 | Sokongan Sampel","Keutamaan sampel helmet & jaket demo"],
+      ["04 | Sokongan HQ","Dokumen teknikal & eksport"]
+    ],
+    contactTitle:"Hubungi & Kerjasama",
+    contactSub:"Eksport, sampel, OEM, ejen rasmi & projek solar",
+    addr:"53, Maewol 2-ro, Seo-gu, Gwangju, Korea",
+    biz:"No. Daftar: 484-88-03557",
+    contactNote:"Hubungi e-mel: gonggan5252@naver.com"
+  },
+  uz: {
+    brand:"KONGGAN E&T Co., Ltd.",
+    heroTitle:"Yorqin EL Xavfsizlik Texnologiyasi,\nEnergiya va Eksport Hamkorligi",
+    heroSub:"EL motoshlem, kurtka, xavfsizlik nimchalari, EL reklama va Indoneziyada quyosh PV / BESS loyihalari.",
+    scopeTitle:"Asosiy Faoliyat Yo'nalishlari",
+    scopeSub:"Koreya va Indoneziyani bog'lovchi eksport va energiya platformasi",
+    scope:[
+      ["EL Shlem va Kurtka","Grab, maxim va NHK haydovchilari uchun tungi yoritish"],
+      ["Jamoat Xavfsizligi","Politsiya, yo'l xizmati va sanoat EL nimchalari"],
+      ["EL Reklama Tablolari","GrabFood yetkazish qutisi va do'konlar uchun yupqa EL"],
+      ["Quyosh PV va BESS","Sulavesi 2 MWp+ va Sumatra 1 MWp TKDN loyihasi"]
+    ],
+    rideTitle:"Haqiqiy Haydash Namoyishi",
+    rideSub:"NHK EL shlem va maxim / Grab kurtkalarida miltillovchi yoritish",
+    rideCap1:"maxim EL kurtka va NHK shlemi (Jakarta)",
+    rideCap2:"Grab EL kurtka va NHK shlemi (Faol miltillash)",
+    sampleTitle:"Haqiqiy Namunalar (11+)",
+    sampleSub:"Shlem, kurtka, xavfsizlik nimchalari, reklama va grafika",
+    p1Cap:"01 | NHK shlem / Grab va maxim kurtkalari",
+    p2Cap:"02 | Politsiya / Yo'l xizmati (ex) / Nimcha",
+    p3Cap:"03 | Yorqin nimcha / GrabFood / MANNA",
+    p4Cap:"04 | EL grafik kurtka / Logotipli nimcha",
+    engTitle:"R&D Dizayn | Tashqi TPU Inverter Qutisi",
+    engSub:"Vintsiz ixcham korpus, pastki markaziy sim chiqish tizimi",
+    engCap1:"Ixcham TPU Quti Ichki Tuzilishi",
+    engCap2:"Pastki Markaziy Sim Chiqish Kesimi",
+    engSpecs:[
+      ["Material","Qattiq TPU (Shore A 80-90)"],
+      ["Sim Chiqishi","Pastki Markazdan"],
+      ["Quvvat","3.7V 800mAh / 80V EL"],
+      ["Tuzilishi","Vintsiz Yaxlit"]
+    ],
+    ipTitle:"2 ta Patent va Indoneziya Savdo Belgisi",
+    ipSub:"Koreya va Indoneziyada himoyalangan texnologiya va brend",
+    ip:[
+      ["KOREYA PATENTI 01","No. 10-2839376","EL Yoritish Modulli Shlem",[
+        "Ariza: 10-2025-0030673 (2025.03.10)",
+        "Berilgan: 2025.07.23",
+        "Egasi: Jongwon Kang",
+        "Tashqi modul EPS qatlamini saqlaydi"
+      ]],
+      ["KOREYA PATENTI 02","No. 10-2954643","EL Yoritish Qatlamli Xavfsizlik Kiyimi",[
+        "Ariza: 10-2025-0200244 (2025.12.16)",
+        "Berilgan: 2026.04.15",
+        "Egasi: Jongwon Kang",
+        "ID ustuvorlik tiklash (2027.04.16 gacha)"
+      ]],
+      ["SAVDO BELGISI ID","IDM001491735","THE SPACE E&T (16-sinf)",[
+        "Ariza: DID2026007404 (2026.01.23)",
+        "Ro'yxatdan o'tgan: 2026.08.10",
+        "Mahsulot: Shlem bezak stikerlari",
+        "9, 11, 37-sinflar rejalashtirilgan"
+      ]]
+    ],
+    idTitle:"Indoneziyada Asosiy Kompaniya Ochilgan",
+    idSub:"Koreya R&D + PT PMA mahalliy ijro platformasi",
+    entity:[
+      ["KOREYA BOSH OFISI (50%)","Konggan E&T Co., Ltd.","Reg: 484-88-03557"],
+      ["CEO (50%)","Jongwon Kang","Indoneziyada 15+ yil"],
+      ["ASOSIY KORXONA","PT THE SPACE INDONESIA","100% Koreya kapitalidagi PT PMA"]
+    ],
+    idTiles:[
+      ["01 | Litsenziya","Quyosh energiyasi KBLI\nNIB da ro'yxatda"],
+      ["02 | EL Namunalar","Shlem va kurtka namunalari\nbojxona jarayoni faol"],
+      ["03 | IP va Brend","IDM001491735 olingan\npatent narxlari so'ralgan"],
+      ["04 | Boshqaruv","Komisaris, PKP va API\ntakomillashmoqda"]
+    ],
+    solTitle:"Indoneziya Quyosh PV va BESS",
+    solSub:"PT THE SPACE INDONESIA Qayta Tiklanuvchi Energiya",
+    solList:[
+      "Sulavesi: Gibrid 2 MWp PV + 5.6 MWh BESS",
+      "Tarif: Kepmen ESDM 264/2026 alohida tarmoq",
+      "Sumatra: 1 MWp TKDN modul va inverter RFQ",
+      "5 ta mahalliy quyosh konsalting hamkori",
+      "EPC va moliyaviy hamkorlik ochiq"
+    ],
+    agTitle:"Xalqaro Rasmiy Agentlarni Taklif Qilamiz",
+    agSub:"ASEAN va Markaziy Osiyoda hamkorlar izlayapmiz",
+    countries:[
+      ["Vyetnam","VIETNAM","cy"],
+      ["Tailand","THAILAND","cy"],
+      ["Malayziya","MALAYSIA","cy"],
+      ["Markaziy Osiyo","O'ZBEKISTON VA MO","hi"],
+      ["Indoneziya","INDONESIA","hi"]
+    ],
+    benefits:[
+      ["01 | Eksklyuziv Hudud","Mamlakat bo'yicha rasmiy himoya"],
+      ["02 | OEM va Logotip","Mahalliy brendlar uchun maxsus EL"],
+      ["03 | Namuna Yordami","Shlem va kurtka namunalari"],
+      ["04 | To'g'ridan-to'g'ri Yordam","Texnik hujjatlar va eksport"]
+    ],
+    contactTitle:"Aloqa va Hamkorlik",
+    contactSub:"Eksport, namunalar, OEM, agentlik va quyosh loyihalari",
+    addr:"53, Maewol 2-ro, Seo-gu, Gwangju, Korea",
+    biz:"Reg: 484-88-03557",
+    contactNote:"Elektron pochta: gonggan5252@naver.com"
+  }
+};
+
+function renderLangStrip(active){
+  const strip = document.getElementById("langStrip");
+  strip.innerHTML = "";
+  LANGS.forEach(l=>{
+    const b = document.createElement("button");
+    b.className = "lang-btn" + (l.code === active ? " active" : "");
+    b.textContent = l.label;
+    b.onclick = ()=>{
+      sessionStorage.setItem("konggan_lang", l.code);
+      render(l.code);
+    };
+    strip.appendChild(b);
+  });
+}
+
+function render(code){
+  const d = DATA[code] || DATA.ko;
+  document.documentElement.lang = code;
+  renderLangStrip(code);
+  document.getElementById("topBrand").textContent = d.brand;
+  document.getElementById("heroTitle").innerHTML = d.heroTitle.replace(/\n/g,"<br>");
+  document.getElementById("heroSub").textContent = d.heroSub;
+  document.getElementById("scopeTitle").textContent = d.scopeTitle;
+  document.getElementById("scopeSub").textContent = d.scopeSub;
+  document.getElementById("scopeGrid").innerHTML = d.scope.map(([t,s])=>
+    `<div class="card"><h3>${t}</h3><p>${s}</p></div>`
+  ).join("");
+  document.getElementById("rideTitle").textContent = d.rideTitle;
+  document.getElementById("rideSub").textContent = d.rideSub;
+  document.getElementById("rideCap1").textContent = d.rideCap1;
+  document.getElementById("rideCap2").textContent = d.rideCap2;
+  document.getElementById("sampleTitle").textContent = d.sampleTitle;
+  document.getElementById("sampleSub").textContent = d.sampleSub;
+  document.getElementById("p1Cap").textContent = d.p1Cap;
+  document.getElementById("p2Cap").textContent = d.p2Cap;
+  document.getElementById("p3Cap").textContent = d.p3Cap;
+  document.getElementById("p4Cap").textContent = d.p4Cap;
+  document.getElementById("engTitle").textContent = d.engTitle;
+  document.getElementById("engSub").textContent = d.engSub;
+  document.getElementById("engCap1").textContent = d.engCap1;
+  document.getElementById("engCap2").textContent = d.engCap2;
+  document.getElementById("engSpecs").innerHTML = d.engSpecs.map(([k,v])=>
+    `<div class="card cyan"><div class="mono">${k}</div><div style="margin-top:4px;font-weight:700;font-size:15px">${v}</div></div>`
+  ).join("");
+  document.getElementById("ipTitle").textContent = d.ipTitle;
+  document.getElementById("ipSub").textContent = d.ipSub;
+  document.getElementById("ipGrid").innerHTML = d.ip.map(([k,n,t,list],i)=>
+    `<div class="card ${i===2?'amber':'cyan'}">
+      <div class="${i===2?'amber-text':'mono'}" style="font-size:12px">${k}</div>
+      <div class="mono" style="font-size:20px;color:#fff;margin:4px 0 6px">${n}</div>
+      <h3>${t}</h3>
+      <ul>${list.map(li=>`<li>• ${li}</li>`).join("")}</ul>
+    </div>`
+  ).join("");
+  document.getElementById("idTitle").textContent = d.idTitle;
+  document.getElementById("idSub").textContent = d.idSub;
+  document.getElementById("entityFlow").innerHTML = d.entity.map(([k,n,m],i)=>
+    `<div class="card ${i===2?'amber':'cyan'}">
+      <div class="${i===2?'amber-text':'mono'}" style="font-size:12px">${k}</div>
+      <h3 style="margin-top:6px;font-size:20px">${n}</h3>
+      <p style="margin-top:4px;color:var(--muted)">${m}</p>
+    </div>`
+  ).join("");
+  document.getElementById("idTiles").innerHTML = d.idTiles.map(([t,b],i)=>
+    `<div class="card ${i===0||i===3?'amber':'cyan'}"><h3>${t}</h3><p>${b.replace(/\n/g,"<br>")}</p></div>`
+  ).join("");
+  document.getElementById("solTitle").textContent = d.solTitle;
+  document.getElementById("solSub").textContent = d.solSub;
+  document.getElementById("solList").innerHTML = d.solList.map(li=>`<li>• ${li}</li>`).join("");
+  document.getElementById("agTitle").textContent = d.agTitle;
+  document.getElementById("agSub").textContent = d.agSub;
+  document.getElementById("countryGrid").innerHTML = d.countries.map(([loc,en,cls])=>
+    `<div class="country-tile ${cls}"><div class="country-name">${loc}</div><div class="country-sub">${en}</div></div>`
+  ).join("");
+  document.getElementById("agBenefits").innerHTML = d.benefits.map(([t,s])=>
+    `<div class="card"><h3>${t}</h3><p>${s}</p></div>`
+  ).join("");
+  document.getElementById("contactTitle").textContent = d.contactTitle;
+  document.getElementById("contactSub").textContent = d.contactSub;
+  document.getElementById("addrText").textContent = d.addr;
+  document.getElementById("bizReg").textContent = d.biz;
+  document.getElementById("contactNote").textContent = d.contactNote;
+}
+
+render(sessionStorage.getItem("konggan_lang") || "ko");
+</script>
+</body>
+</html>
