@@ -168,7 +168,7 @@ footer{padding:28px 16px 0;max-width:1120px;margin:0 auto;text-align:center;font
     <div class="divider-line"></div>
     <div class="video-wrap">
       <video id="promoVideo" controls playsinline preload="metadata" poster="hero-el.png">
-        <source id="promoVideoSrc" src="videos/ko.mp4?v=4" type="video/mp4">
+        <source id="promoVideoSrc" src="videos/ko.mp4?v=5" type="video/mp4">
       </video>
     </div>
     <div class="video-note" id="vidNote">124 BPM 연속 배경음악 · 실물 주행 · 특허 2건 · 인도네시아 메인법인 · 에이전시 모집</div>
@@ -1024,7 +1024,7 @@ function render(code){
   document.getElementById("vidNote").textContent = vt[2];
   const vEl = document.getElementById("promoVideo");
   const vSrc = document.getElementById("promoVideoSrc");
-  const nextSrc = "videos/" + (VID_TEXT[code] ? code : "ko") + ".mp4?v=4";
+  const nextSrc = "videos/" + (VID_TEXT[code] ? code : "ko") + ".mp4?v=5";
   if (vSrc.getAttribute("src") !== nextSrc) {
     vSrc.setAttribute("src", nextSrc);
     vEl.load();
