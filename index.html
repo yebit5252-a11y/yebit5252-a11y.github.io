@@ -163,12 +163,12 @@ footer{padding:28px 16px 0;max-width:1120px;margin:0 auto;text-align:center;font
 
 <main class="container">
   <section id="promoVideoSection">
-    <h2 class="sec-title" id="vidTitle">공식 홍보영상 (1분 49초)</h2>
+    <h2 class="sec-title" id="vidTitle">공식 홍보영상 (1분 57초)</h2>
     <p class="sec-desc" id="vidSub">상단 언어 버튼을 누르시면 해당 언어의 홍보영상으로 자동 전환됩니다.</p>
     <div class="divider-line"></div>
     <div class="video-wrap">
       <video id="promoVideo" controls playsinline preload="metadata" poster="hero-el.png">
-        <source id="promoVideoSrc" src="videos/ko.mp4" type="video/mp4">
+        <source id="promoVideoSrc" src="videos/ko.mp4?v=4" type="video/mp4">
       </video>
     </div>
     <div class="video-note" id="vidNote">124 BPM 연속 배경음악 · 실물 주행 · 특허 2건 · 인도네시아 메인법인 · 에이전시 모집</div>
@@ -1005,13 +1005,13 @@ function renderLangStrip(active){
 
 
 const VID_TEXT = {
-  ko: ["공식 홍보영상 (1분 49초)", "상단 언어 버튼을 누르시면 해당 언어의 홍보영상으로 자동 전환됩니다.", "124 BPM 연속 배경음악 · 실물 주행 · 특허 2건 · 인도네시아 메인법인 · 에이전시 모집"],
-  en: ["Official Promo Video (1m 49s)", "Switch language above to watch the promo video in that language.", "124 BPM Soundtrack · Real Riding · 2 Patents · Indonesia PT PMA · Global Agencies"],
-  id: ["Video Promosi Resmi (1m 49d)", "Ganti bahasa di atas untuk memutar video sesuai bahasa pilihan.", "Musik 124 BPM · Uji Jalan · 2 Paten · PT PMA Indonesia · Agen Resmi"],
-  vi: ["Video giới thiệu chính thức (1p 49g)", "Chọn ngôn ngữ phía trên để xem video theo ngôn ngữ tương ứng.", "Nhạc nền 124 BPM · Chạy thực tế · 2 Bằng sáng chế · PT PMA · Tuyển đại lý"],
-  th: ["วิดีโอแนะนำอย่างเป็นทางการ (1 นาที 49 วิ)", "กดเปลี่ยนภาษาด้านบนเพื่อรับชมวิดีโอในภาษานั้นได้ทันที", "เพลงประกอบ 124 BPM · วิ่งจริง · สิทธิบัตร 2 ฉบับ · PT PMA · รับตัวแทน"],
-  ms: ["Video Promosi Rasmi (1m 49s)", "Tukar bahasa di atas untuk menonton video dalam bahasa pilihan.", "Muzik 124 BPM · Demo Sebenar · 2 Paten · PT PMA · Ejen Rasmi"],
-  uz: ["Rasmiy promo-video (1d 49s)", "Tegishli tildagi videoni ko'rish uchun yuqoridan tilni tanlang.", "124 BPM musiqa · Haqiqiy haydash · 2 ta patent · PT PMA · Agentlik"]
+  ko: ["공식 홍보영상 (1분 57초)", "상단 언어 버튼을 누르시면 해당 언어의 홍보영상으로 자동 전환됩니다.", "124 BPM 연속 배경음악 · 실물 주행 · 특허 2건 · 인도네시아 메인법인 · 에이전시 모집"],
+  en: ["Official Promo Video (1m 57s)", "Switch language above to watch the promo video in that language.", "124 BPM Soundtrack · Real Riding · 2 Patents · Indonesia PT PMA · Global Agencies"],
+  id: ["Video Promosi Resmi (1m 57d)", "Ganti bahasa di atas untuk memutar video sesuai bahasa pilihan.", "Musik 124 BPM · Uji Jalan · 2 Paten · PT PMA Indonesia · Agen Resmi"],
+  vi: ["Video giới thiệu chính thức (1p 57g)", "Chọn ngôn ngữ phía trên để xem video theo ngôn ngữ tương ứng.", "Nhạc nền 124 BPM · Chạy thực tế · 2 Bằng sáng chế · PT PMA · Tuyển đại lý"],
+  th: ["วิดีโอแนะนำอย่างเป็นทางการ (1 นาที 57 วิ)", "กดเปลี่ยนภาษาด้านบนเพื่อรับชมวิดีโอในภาษานั้นได้ทันที", "เพลงประกอบ 124 BPM · วิ่งจริง · สิทธิบัตร 2 ฉบับ · PT PMA · รับตัวแทน"],
+  ms: ["Video Promosi Rasmi (1m 57s)", "Tukar bahasa di atas untuk menonton video dalam bahasa pilihan.", "Muzik 124 BPM · Demo Sebenar · 2 Paten · PT PMA · Ejen Rasmi"],
+  uz: ["Rasmiy promo-video (1d 57s)", "Tegishli tildagi videoni ko'rish uchun yuqoridan tilni tanlang.", "124 BPM musiqa · Haqiqiy haydash · 2 ta patent · PT PMA · Agentlik"]
 };
 
 function render(code){
@@ -1024,7 +1024,7 @@ function render(code){
   document.getElementById("vidNote").textContent = vt[2];
   const vEl = document.getElementById("promoVideo");
   const vSrc = document.getElementById("promoVideoSrc");
-  const nextSrc = "videos/" + (VID_TEXT[code] ? code : "ko") + ".mp4";
+  const nextSrc = "videos/" + (VID_TEXT[code] ? code : "ko") + ".mp4?v=4";
   if (vSrc.getAttribute("src") !== nextSrc) {
     vSrc.setAttribute("src", nextSrc);
     vEl.load();
